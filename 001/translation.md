@@ -1,4 +1,4 @@
-# Cirey 001 (extract, DRAFT): Graffigny to Devaux, the night of 29 December 1738
+# Cirey 001: Graffigny to Devaux, the night of 29 December 1738
 
 **Source:** *Vie privée de Voltaire et de Mme du Châtelet, pendant un séjour de six mois à Cirey, par l'auteur des Lettres péruviennes* (Paris, Treuttel et Würtz, 1820), "Lettre XXIX", pp. 253–261. Scan: https://archive.org/details/india.history.resource.117098 (OCR in `source-ocr-excerpt.txt`, very noisy). **Status: CHECKED against the page images** (leaf = printed page + 11 on archive.org), pp. 253–265, on 2026-12-21 (see the pagination note): my reading of the French matches the print; du Châtelet's insults on p. 256 are italic, as her quoted words. The OCR file has many slips; do not quote it. The 1820 text is an old edition, probably edited; I have not seen the manuscripts or the modern critical edition (Voltaire Foundation), which would differ. The letter is dated only "Cirey." in this printing; the editor's note says she wrote it over several days. The events are dated by Graffigny herself: "Le 29 décembre".
 
