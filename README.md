@@ -10,5 +10,6 @@ All source is the 1820 printing *Vie privée de Voltaire et de Mme du Châtelet,
 | [002](002/translation.md) | Graffigny to Devaux, Feb 1739, two short letters | 279–282 | checked |
 | [003](003/translation.md) | Mme de Staal to Mme du Deffand, Sceaux, 15 Aug 1747 | 283–291 | checked |
 | [004](004/translation.md) | Mme de Staal to Mme du Deffand, early Aug 1747 (the smuggled parts of *Boursoufle*), quoted in Asse's footnote | Asse 1879 p. 239 | checked |
+| [005](005/translation.md) | Mme de Staal to Mme du Deffand, Sorel, July 1747 (1809 ed., Lettre L; date doubtful) | 1809 ed. pp. 153–156 | checked |
 
 Caveats: the 1820 editor may have tidied Graffigny's text; I have not seen the modern Voltaire Foundation edition of her correspondence. Graffigny's account is one-sided (du Châtelet's own side is not here). Glosses and guesses are marked in each file's notes. `001/source-ocr-excerpt.txt` is noisy OCR, do not quote it.
