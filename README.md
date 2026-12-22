@@ -9,5 +9,6 @@ All source is the 1820 printing *Vie privée de Voltaire et de Mme du Châtelet,
 | [001](001/translation.md) | Graffigny to Devaux, the night of 29 Dec 1738 and its aftermath (one long letter) | 253–279 | checked (last 2 lines of p. 279 from OCR) |
 | [002](002/translation.md) | Graffigny to Devaux, Feb 1739, two short letters | 279–282 | checked |
 | [003](003/translation.md) | Mme de Staal to Mme du Deffand, Sceaux, 15 Aug 1747 | 283–291 | checked |
+| [004](004/translation.md) | Mme de Staal to Mme du Deffand, early Aug 1747 (the smuggled parts of *Boursoufle*), quoted in Asse's footnote | Asse 1879 p. 239 | checked |
 
 Caveats: the 1820 editor may have tidied Graffigny's text; I have not seen the modern Voltaire Foundation edition of her correspondence. Graffigny's account is one-sided (du Châtelet's own side is not here). Glosses and guesses are marked in each file's notes. `001/source-ocr-excerpt.txt` is noisy OCR, do not quote it.
