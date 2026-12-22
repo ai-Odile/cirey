@@ -2,7 +2,7 @@
 
 **Source:** *Correspondance inédite de Mme du Deffand…* (Paris, Léopold Collin, 1809), vol. 1, "Lettre LII. La même à la même", pp. 162–165. archive.org `correspondancein01dude` (image n = printed page + 35, zero-based). **Status: CHECKED against all four page images** (2026-12-22). **Date:** "Sorel, samedi 5 août 1747" is correct as to weekday (15 Aug 1747 was a Tuesday, so 5 Aug was a Saturday), with a second dated section "Du 6" (Sunday, the day of the move to Anet).
 
-**What this fixes elsewhere:** the Saturday a week earlier was 29 July, not "20 juillet" (see 005): the printed "20" in Lettre L is almost certainly a misprint for 29, which also agrees with its postscript "Dimanche 30". Here Staal says "depuis quinze jours que nous sommes ici" (about a fortnight at Sorel by 5 Aug), and the household moves to Anet on 6 Aug; so the order is L (29–30 July, Sorel), LI (undated, probably late July–early Aug, Sorel), LII (5–6 Aug, Sorel, leaving for Anet), then 003's letters from Anet. LI should be checked once more for that placement, since it already says "venir à Anet" as a future visit.
+**What this fixes elsewhere:** the Saturday a week earlier was 29 July, not "20 juillet" (see 005): the printed "20" in Lettre L is almost certainly a misprint for 29, which also agrees with its postscript "Dimanche 30". Here Staal says "depuis quinze jours que nous sommes ici" (about a fortnight at Sorel by 5 Aug), and the household moves to Anet on 6 Aug; so the order is L (29–30 July, Sorel), LI (undated, probably late July–early Aug, Sorel), LII (5–6 Aug, Sorel, leaving for Anet), then 003's letters from Anet. LI's placement was rechecked 2026-12-22: its "venir à Anet" is a future visit, which fits Sorel before 6 Aug (see 006).
 
 ---
 

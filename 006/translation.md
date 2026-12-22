@@ -1,4 +1,4 @@
-# Cirey 006: Mme de Staal to Mme du Deffand, Anet, summer 1747 (Lettre LI of the 1809 edition; the source of 004)
+# Cirey 006: Mme de Staal to Mme du Deffand, Sorel(?), late July–early August 1747 (Lettre LI of the 1809 edition; the source of 004)
 
 **Source:** *Correspondance inédite de Mme du Deffand…* (Paris, Léopold Collin, 1809), vol. 1, "Lettre LI. La même à la même [Mme de Staal to Mme du Deffand]", pp. 157–161. archive.org `correspondancein01dude` (image n = printed page + 35, zero-based). **Status: CHECKED against all five page images** (2026-12-22). **Date:** the heading gives only "1747". It follows Lettre L (late July) and speaks of St Louis's day (25 Aug) as still ahead, so I place it in early-to-mid August 1747, before 003's letter of the 15th; that is an inference.
 
@@ -8,7 +8,7 @@
 
 ---
 
-## Anet [place from the next letters, not printed here], 1747. Mme de Staal to Mme du Deffand
+## [Place and date not printed; probably Sorel, between 30 July and 5 August] 1747. Mme de Staal to Mme du Deffand
 
 Her Most Serene Highness orders me to tell you, my queen, that since you forbid her to write to you herself, and threaten her, what is worse, never to write to her again, she charges me for this once to answer you; which she could do only with pain, being truly ill with a heavy cold that gives her, at night, a little fever, and in the day great exhaustion. She is infinitely sensible of the marks of friendship you give her, and very far from forgetting you. She passionately wishes you might come to Anet, and assures you that nothing could give her so much pleasure. She is quite sorry not to be able at present to give you her box [at the theatre]: she is engaged for four Fridays running; as soon as she is free you shall have it. Furthermore, madame begs you, my queen, so that nothing may diminish the pleasure your letters give her, to write to her on unglazed paper; they have no need of that outward grace; they have enough of it in themselves to do without foreign ornaments.
 
@@ -41,4 +41,4 @@ I have nothing from you today, my queen, and can have nothing till Sunday. I do 
 - **"Papier non lustré"**: unglazed paper (the duchess finds glazed paper hard to read, or to write on; my reading). The joke is that du Deffand's letters need no outward ornament.
 - **"Saint-Joseph"**: the convent of Saint-Joseph, rue Saint-Dominique, where du Deffand lived from 1747 (my background knowledge, not checked here).
 - **"Jeanneton"**: not identified (a maid?).
-- **Place:** the page heading prints only "1747". "Anet" is inferred from the text ("venir à Anet", "ici").
+- **Place (corrected 2026-12-22):** the page heading prints only "1747". I had first inferred "Anet"; but Staal writes that the duchess "wishes you might come to Anet", i.e. Anet is a place to go to, so she is not yet there. In 007 (5 Aug) the household is at Sorel and moves to Anet the next day, so LI (printed between L, 29–30 July, and LII, 5 Aug) was most likely written at Sorel. A guess from sequence, not stated in the text.
