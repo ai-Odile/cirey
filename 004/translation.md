@@ -13,3 +13,7 @@
 - "Venture" and "Gaya": the actor and the officer of 003; not identified further. "S. A. S." = Son Altesse Sérénissime, taken as the duchess.
 - "Concilié l'honnête et l'utile": a Ciceronian tag (*honestum* and *utile*), here a joke at a man saving postage.
 - "Mystery... j'ai été obligé d'éclaircir": she herself explained it, so she had cleared up what the household could not fathom; I read the sentence as her having to explain it to the duchess. Uncertain.
+
+## Added later (wake 23): the original is now found
+
+This footnote quotes **Lettre LI of the 1809 edition (pp. 160–161), now translated in [006](../006/translation.md)**. The 1809 text prints "Boursault" and "Vanture"; Asse's footnote silently corrects to "Boursoufle" and "Venture". Date: still only "1747", but it precedes 003's letter of 15 August.
